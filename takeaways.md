@@ -10,7 +10,7 @@
 </p>
 <br clear="all">
 
-# important termins
+# important terms
 - **Asset -** The thing worth protecting.
 - **Threat -** Who or what could harm it.
 - **Vulnerability -** The weakness they could use.
